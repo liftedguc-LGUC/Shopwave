@@ -1,0 +1,34 @@
+[
+  {
+    "id": "mr0ghgpamjeof",
+    "name": "Sneka",
+    "email": "snekakumar925@gmail.com",
+    "password": "$2a$10$OSYN0Y0cY59mGeK5KqkGvuBhZYckVI91uXmyMqqKcwNLqjdS6s/lG",
+    "role": "customer",
+    "createdAt": "2026-06-30T09:40:21.838Z"
+  },
+  {
+    "id": "mr0gl1z9udfck",
+    "name": "Sneka",
+    "email": "siarans14@gmail.com",
+    "password": "$2a$10$MFm3pfniCWACehL902vrZ.q5kMoJiIb5kkRPVq.gZwvwQDTkr7yIa",
+    "role": "owner",
+    "createdAt": "2026-06-30T09:43:09.381Z"
+  },
+  {
+    "id": "mrndl9z13vxs3",
+    "name": "blink",
+    "email": "liftedguc@gmail.com",
+    "password": "$2a$10$ltr3RxR6FzuoqNyIJXoNh.6l3GT1jBf559kusdyMRoVsAIvuVNIg2",
+    "role": "customer",
+    "createdAt": "2026-07-16T10:38:02.941Z"
+  },
+  {
+    "id": "mrnds74os2ccf",
+    "name": "Admin Blinkdrop",
+    "email": "uduhlifted29@gmail.com",
+    "password": "$2a$10$xZ2UPSS/D4J9H4WSMfqL/eTvNGZl2Wouy2w1VfQw8GAzSIr6tnMY.",
+    "role": "owner",
+    "createdAt": "2026-07-16T10:43:25.848Z"
+  }
+]
